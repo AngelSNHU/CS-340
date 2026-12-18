@@ -4,7 +4,7 @@
 
 ### How do I write programs that are easy to read and change?
 
-I try to give each part of my code one job and name things so I can tell what they do when I come back to them later. For Project Two, I reused the CRUD module I made in Project One. The module handled the connection to MongoDB, so when I needed records for the dashboard, I could just call `read()` and give it a filter. That made it easier to change what the dashboard searched for without messing with the database connection. I could use that same module for another shelter dashboard or a tool that adds or updates animal records.
+I try to give each part of my code one job and name things so I can tell what they do when I come back to them later. For Project Two, I reused the CRUD module I made in Project One. The module handled the connection to MongoDB, so when I needed records for the dashboard, I could just call read() and give it a filter. That made it easier to change what the dashboard searched for without messing with the database connection. I could use that same module for another shelter dashboard or a tool that adds or updates animal records.
 
 ### How do I approach a problem as a computer scientist?
 
